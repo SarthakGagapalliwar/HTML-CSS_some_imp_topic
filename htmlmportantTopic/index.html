@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+
+The <!DOCTYPE html> declaration is not an HTML tag—it’s a document type 
+declaration that tells the browser what version of HTML your page is written in. 
+Specifically:
+<!DOCTYPE html> tells the browser that the document is written in HTML5.
+It ensures that the browser renders the page in standards mode, not quirks mode. 
+Quirks mode can cause inconsistent behavior between browsers.
+Without it, browsers might guess the HTML version and render your page incorrectly.
+
+
+
+ChatGPT said:
+
+The <meta charset="UTF-8"> tag in HTML specifies the character encoding for your web page. 
+Here's what it does and why we use it:
+charset="UTF-8" tells the browser to use UTF-8 encoding, which supports almost all characters from all languages 
+(English, Hindi, Chinese, emojis, etc.).
+It ensures that special characters like ©, ñ, 😊, or accented letters display correctly.
+Without this tag, some browsers might misinterpret special characters, showing weird symbols instead.
+
+
+
+The <meta name="viewport" content="width=device-width, initial-scale=1.0"> tag is used 
+to control how your webpage is displayed on different devices, especially on mobile. Here’s what it does:
+name="viewport" → Targets the viewport, which is the visible area of the web page on the user’s device.
+content="width=device-width" → Makes the page match the width of the device’s screen, so it doesn’t look zoomed out or cut off.
+initial-scale=1.0 → Sets the initial zoom level when the page loads to 100% (no zoom).
+
+Without this tag:
+Mobile browsers might shrink your desktop layout, making text tiny.
+Responsive CSS (@media queries, flexible layouts) may not work properly.
+
+In short: this tag makes your webpage mobile-friendly and responsive.

@@ -1,0 +1,36 @@
+/* flex-grow
+flex-shrink
+flex-basis */
+
+
+/* 
+1. flex-grow
+👉 Decides how much extra space a flex item should take when there is free space in the container.
+flex-grow: 0 → don’t grow at all.
+flex-grow: 1 → grow and share space equally with others.
+flex-grow: 2 → grow twice as much as items with 1.
+
+2. flex-shrink
+👉 Decides how much the item should shrink when the container is too small.
+flex-shrink: 0 → don’t shrink (always keep its size).
+flex-shrink: 1 → shrink normally.
+flex-shrink: 2 → shrink twice as fast as items with 1.
+
+3. flex-basis
+👉 Sets the item’s starting size (before growing or shrinking).
+Can be in px, %, auto.
+Example: flex-basis: 200px → item starts at 200px wide
+
+
+⚡Think of it like this:
+basis = starting size,
+grow = how much to expand if space left,
+shrink = how much to squeeze if space tight.
+
+
+flex => hte flex css shortthand proprty sets how flex item will grow or shrink
+of fit the space avaliable in the flex continer
+
+flex: 1 1 0;
+flex-grow flex-shrink flex-basis
+*/
